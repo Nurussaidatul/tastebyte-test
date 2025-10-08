@@ -1,0 +1,5 @@
+{
+  "name": "TasteByte",
+  "description": "A platform for storing and recommending nutritious food recipes, aimed at students and professionals who are often confused about determining their daily menu. It helps users choose healthy food that suits their tastes and budget, easily and quickly, while providing nutritional education.",
+  "requestFramePermissions": []
+}
